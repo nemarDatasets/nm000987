@@ -1,0 +1,68 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "S.A. Kurkin": {},
+    "Artem Badarin": {
+      "orcid": "0000-0002-3212-5890"
+    },
+    "V.A. Maximenko": {},
+    "Vadim V. Grubov": {},
+    "Alexander E. Hramov": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.13530863",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000987",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000987",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "fNIRS dataset for the analysis of oxygen saturation in the primary motor cortex during a single hand movement.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "11.09 MB (19 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv",
+    ".yml"
+  ],
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings used to analyze oxygen saturation in the primary motor cortex during single hand movements. It is a BIDS-formatted release of data originally deposited on figshare. The data support studies of hemodynamic responses associated with motor activity.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "Motor Cortex",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
+    },
+    {
+      "term": "oxygen saturation"
+    },
+    {
+      "term": "hand movement"
+    },
+    {
+      "term": "hemodynamic response"
+    }
+  ],
+  "source_hash": "f2100dde5f2a164ed64e44eec3669a7c83a7c7f8328ad9dcc14f0ab5508a9a66"
+}
