@@ -1,0 +1,27 @@
+{
+  "Name": "fNIRS dataset for the analysis of oxygen saturation in the primary motor cortex during a single hand movement.",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Version": "1.0.0",
+  "Authors": [
+    "S.A. Kurkin",
+    "Artem Badarin",
+    "V.A. Maximenko",
+    "Vadim V. Grubov",
+    "Alexander E. Hramov"
+  ],
+  "EthicsApprovals": [
+    "The experimental procedure was performed following the Helsinki’s Declaration and approved by the local Ethics Committee of the Innopolis University. (upstream_repo_description)"
+  ],
+  "ReferencesAndLinks": [
+    "https://figshare.com/articles/dataset/fNIRS_dataset_for_the_analysis_of_oxygen_saturation_in_the_primary_motor_cortex_during_a_single_hand_movement_/13530863/1"
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://figshare.com/articles/dataset/fNIRS_dataset_for_the_analysis_of_oxygen_saturation_in_the_primary_motor_cortex_during_a_single_hand_movement_/13530863/1",
+      "DOI": "doi:10.6084/m9.figshare.13530863"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+}

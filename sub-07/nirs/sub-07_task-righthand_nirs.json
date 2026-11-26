@@ -1,0 +1,13 @@
+{
+  "TaskName": "righthand",
+  "SamplingFrequency": 7.8125,
+  "NIRSChannelCount": 0,
+  "NIRSSourceOptodeCount": 23,
+  "NIRSDetectorOptodeCount": 23,
+  "RecordingDuration": 371.2,
+  "RecordingType": "continuous",
+  "MiscChannelCount": 23,
+  "Manufacturer": "NIRx",
+  "ManufacturersModelName": "NIRScout",
+  "TaskDescription": "Single right hand movement trials (18.56 s epochs concatenated; baseline-corrected O2sat from NIRScout 8x8 23-ch M1 montage)."
+}
