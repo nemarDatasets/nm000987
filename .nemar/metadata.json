@@ -2,7 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS dataset for the analysis of oxygen saturation in the primary motor cortex during a single hand movement.",
-  "description": "Baseline-corrected oxygen saturation (SaO2) signals recorded with functional near-infrared spectroscopy over the primary motor cortex while healthy adult volunteers moved the left or right hand. The BIDS derivative dataset contains single 18-s trials from 9 subjects (23 channels, 7.8125 Hz sampling rate, about 20 trials per hand), converted from the figshare release to SNIRF format.",
+  "description": "Baseline-corrected oxygen saturation (relative change) recorded with functional near-infrared spectroscopy over the primary motor cortex while participants moved the left or right hand. The dataset includes single 18-s trials from 9 subjects across 23 channels, recorded with a NIRScout system at 7.8125 Hz. It is a BIDS/SNIRF conversion of the fNIRS portion of a figshare release and is typed as a derivative because only epoched, preprocessed trials are available.",
+  "methods_description": "Each trial consisted of a 2 s fixation cross, a 1.5 s arrow cue indicating the hand, 5 s of finger bending and unbending, and 15 s of rest. There were 40 trials per participant (20 per hand) in random order. Data were acquired with a NIRScout (NIRx) with 8 sources and 8 detectors over the primary motor cortex on an EASYCAP cap, band-pass filtered at 0.01-0.1 Hz, and baseline-corrected as (SaO2 - SaO2base)/SaO2base.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -22,20 +23,20 @@
       "term": "oxygen saturation"
     },
     {
-      "term": "primary motor cortex"
-    },
-    {
-      "term": "hand movement"
-    },
-    {
       "term": "Motor Cortex",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
     },
     {
+      "term": "hand movement"
+    },
+    {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -66,7 +67,7 @@
     "nirs"
   ],
   "sizes": [
-    "33.03 MB (220 files)"
+    "62.51 MB (490 files)"
   ],
   "formats": [
     ".json",
@@ -74,6 +75,5 @@
     ".tsv",
     ".yml"
   ],
-  "methods_description": "fNIRS was acquired with a NIRScout system (NIRx) with 8 sources and 8 detectors placed over the primary motor cortex on an EASYCAP cap (23 channels, 7.8125 Hz). Each trial consisted of a 2 s fixation cross, a 1.5 s arrow cue indicating the hand, 5 s of finger bending and unbending, and 15 s of rest, with 40 trials (20 per hand) in random order. Data were band-pass filtered (0.01-0.1 Hz), converted with the modified Beer-Lambert law, and baseline-corrected as (SaO2 - SaO2base)/SaO2base.",
-  "source_hash": "2c81384b6fec121bf7ee087e5b03a8d5b9b805c65d8ecdf4452c58e2161b3f89"
+  "source_hash": "cabbb288140e272f35d4667a6ec474e3e18be3573ee3b825292e94f2c4229b3c"
 }
