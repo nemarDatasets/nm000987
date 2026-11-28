@@ -36,3 +36,6 @@ The EMG envelopes in `data.mat` (`subject_EMG`) and the montage figure remain at
 ## License and citation
 CC-BY-4.0. Please cite the source dataset (https://doi.org/10.6084/m9.figshare.13530863). A paper with the same title and authors is
 https://doi.org/10.1140/epjp/s13360-021-01516-7 (the record itself does not link it).
+
+## SNIRF data type label (version 1.0.2)
+- The SNIRF files label the signal with the SNIRF specification label StO2 (tissue oxygen saturation); earlier files used the non-standard label O2sat. The values are the source's relative change of oxygen saturation, (SaO2 - SaO2base)/SaO2base, a dimensionless quantity, not absolute saturation. Channel names in channels.tsv end in StO2.
