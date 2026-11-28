@@ -1,2 +1,7 @@
-1.0.0 2026-11-26
+1.0.0 2026-11-28
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
+
+2.0.0 2026-11-28
+  - Re-converted from data.mat. The first NEMAR copy had concatenated the trials of each hand into one "continuous" series with a synthetic time axis and was typed raw; that copy is replaced.
+  - Changes made to the original (https://doi.org/10.6084/m9.figshare.13530863, version 1): MATLAB arrays written as SNIRF, one file per trial, values and time vector unchanged; hand and source trial index written to events.tsv; EMG envelopes and the figure not included.
+  - Typed as a BIDS derivative: the source holds baseline-corrected, band-pass filtered oxygen-saturation trials.

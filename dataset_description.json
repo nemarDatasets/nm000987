@@ -1,7 +1,7 @@
 {
   "Name": "fNIRS dataset for the analysis of oxygen saturation in the primary motor cortex during a single hand movement.",
   "BIDSVersion": "1.10.0",
-  "DatasetType": "raw",
+  "DatasetType": "derivative",
   "License": "CC-BY-4.0",
   "Version": "1.0.0",
   "Authors": [
@@ -12,16 +12,26 @@
     "Alexander E. Hramov"
   ],
   "EthicsApprovals": [
-    "The experimental procedure was performed following the Helsinki’s Declaration and approved by the local Ethics Committee of the Innopolis University. (upstream_repo_description)"
+    "The experimental procedure was performed following the Helsinki’s Declaration and approved by the local Ethics Committee of the Innopolis University. (https://doi.org/10.6084/m9.figshare.13530863)"
   ],
   "ReferencesAndLinks": [
-    "https://figshare.com/articles/dataset/fNIRS_dataset_for_the_analysis_of_oxygen_saturation_in_the_primary_motor_cortex_during_a_single_hand_movement_/13530863/1"
+    "https://figshare.com/articles/dataset/13530863"
   ],
   "SourceDatasets": [
     {
-      "URL": "https://figshare.com/articles/dataset/fNIRS_dataset_for_the_analysis_of_oxygen_saturation_in_the_primary_motor_cortex_during_a_single_hand_movement_/13530863/1",
+      "URL": "https://figshare.com/articles/dataset/13530863",
       "DOI": "doi:10.6084/m9.figshare.13530863"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks."
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "GeneratedBy": [
+    {
+      "Name": "Authors' processing before release",
+      "Description": "In the words of the source record (https://doi.org/10.6084/m9.figshare.13530863): 'We applied a band-pass filter (0.01 - 0.1 Hz) to pre-process experimental fNIRS data before all calculations based on the modified Beer-Lambert law. FNIRS data acquisition and pre-processing procedures were performed with \"NIRScout\" software.' and 'The 18-s fNIRS trials were corrected to the baseline as (SaO2 - SaO2base)/SaO2base'. data.mat holds these baseline-corrected single trials."
+    },
+    {
+      "Name": "nemar-digestion-framework",
+      "Description": "Format conversion of data.mat to SNIRF/BIDS without changing values: one epoched run per trial, source time vector kept."
+    }
+  ]
 }

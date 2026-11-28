@@ -1,5 +1,5 @@
 {
   "NIRSCoordinateSystem": "Other",
   "NIRSCoordinateUnits": "n/a",
-  "NIRSCoordinateSystemDescription": "Optode positions are not stored numerically in data.mat; channel layout is illustrated in Fig1.png (23 M1 channels)."
+  "NIRSCoordinateSystemDescription": "The source states no optode coordinates; optodes.tsv coordinates are n/a and the SNIRF position arrays hold NaN."
 }

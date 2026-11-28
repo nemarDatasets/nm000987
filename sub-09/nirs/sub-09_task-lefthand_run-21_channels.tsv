@@ -1,0 +1,24 @@
+name	type	source	detector	wavelength_nominal	units	status
+S1_D1 o2sat	MISC	S1	D1	n/a	n/a	good
+S2_D2 o2sat	MISC	S2	D2	n/a	n/a	good
+S3_D3 o2sat	MISC	S3	D3	n/a	n/a	good
+S4_D4 o2sat	MISC	S4	D4	n/a	n/a	good
+S5_D5 o2sat	MISC	S5	D5	n/a	n/a	good
+S6_D6 o2sat	MISC	S6	D6	n/a	n/a	good
+S7_D7 o2sat	MISC	S7	D7	n/a	n/a	good
+S8_D8 o2sat	MISC	S8	D8	n/a	n/a	good
+S9_D9 o2sat	MISC	S9	D9	n/a	n/a	good
+S10_D10 o2sat	MISC	S10	D10	n/a	n/a	good
+S11_D11 o2sat	MISC	S11	D11	n/a	n/a	good
+S12_D12 o2sat	MISC	S12	D12	n/a	n/a	good
+S13_D13 o2sat	MISC	S13	D13	n/a	n/a	good
+S14_D14 o2sat	MISC	S14	D14	n/a	n/a	good
+S15_D15 o2sat	MISC	S15	D15	n/a	n/a	good
+S16_D16 o2sat	MISC	S16	D16	n/a	n/a	good
+S17_D17 o2sat	MISC	S17	D17	n/a	n/a	good
+S18_D18 o2sat	MISC	S18	D18	n/a	n/a	good
+S19_D19 o2sat	MISC	S19	D19	n/a	n/a	good
+S20_D20 o2sat	MISC	S20	D20	n/a	n/a	good
+S21_D21 o2sat	MISC	S21	D21	n/a	n/a	good
+S22_D22 o2sat	MISC	S22	D22	n/a	n/a	good
+S23_D23 o2sat	MISC	S23	D23	n/a	n/a	good

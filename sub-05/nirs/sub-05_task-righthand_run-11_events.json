@@ -1,0 +1,20 @@
+{
+  "onset": {
+    "Description": "Start of the trial segment, relative to its first sample",
+    "Units": "s"
+  },
+  "duration": {
+    "Description": "Length of the trial segment (last value of the source time vector plus one sample)",
+    "Units": "s"
+  },
+  "trial_type": {
+    "Description": "Hand the participant was instructed to move in this trial (source fields O2sat_baseline_correction_right / _left)",
+    "Levels": {
+      "right_hand_movement": "right-hand trial",
+      "left_hand_movement": "left-hand trial"
+    }
+  },
+  "source_trial": {
+    "Description": "0-based index of the trial along the second axis of the source array for this hand. The source says the 40 trials were presented in random order; the order of left and right trials relative to each other is not in the file."
+  }
+}

@@ -1,13 +1,38 @@
 # fNIRS dataset for the analysis of oxygen saturation in the primary motor cortex during a single hand movement.
-
-BIDS-formatted FNIRS dataset prepared for open release on NEMAR under **CC-BY-4.0**.
-
-## Source & Attribution
-
-- **Source URL:** https://figshare.com/articles/dataset/fNIRS_dataset_for_the_analysis_of_oxygen_saturation_in_the_primary_motor_cortex_during_a_single_hand_movement_/13530863/1
-- **Source DOI:** 10.6084/m9.figshare.13530863
-- **License:** CC-BY-4.0
-
-## Ethics Approval
-
-> The experimental procedure was performed following the Helsinki’s Declaration and approved by the local Ethics Committee of the Innopolis University. (upstream_repo_description)
+Functional near-infrared spectroscopy (fNIRS) trials recorded over the primary motor cortex while participants moved the left or
+the right hand, released by S.A. Kurkin, Artem Badarin, V.A. Maximenko, Vadim V. Grubov and Alexander E. Hramov on figshare
+(https://doi.org/10.6084/m9.figshare.13530863, CC BY 4.0). This is a BIDS copy of the fNIRS part of that release. The dataset name is the title of the source record.
+## What the source contains, and what is here
+The source is one MATLAB file, `data.mat`. Its fNIRS part (`subject_O2sat`) holds, for 9 subjects, baseline-corrected oxygen
+saturation for single trials: arrays of 145 samples x 20 trials x 23 channels per hand (one subject has 21 trials per hand), with a
+time vector from 0 to 18.43 s (sample interval 0.128 s, i.e. the 7.8125 Hz sampling rate the record states). The source does not
+hold continuous recordings or raw light intensities. For that reason the dataset is typed as a BIDS derivative
+(`DatasetType: derivative`); `GeneratedBy` in `dataset_description.json` quotes the record's description of the processing.
+- Each run is ONE trial, written unchanged with the source time vector, `RecordingType` "epoched". `task-righthand` and
+  `task-lefthand` hold the right-hand and left-hand trials; `run-KK` is the position of the trial in the source array for that hand.
+- The signal is the relative change of oxygen saturation, (SaO2 - SaO2base)/SaO2base (source record), a dimensionless quantity.
+  It is not oxy- or deoxyhaemoglobin concentration, and the source does not hold those. BIDS and MNE-Python have no channel type
+  for it: the channels are typed MISC, and `mne.io.read_raw_snirf` (MNE 1.13) does not open these files. The SNIRF files are valid
+  and can be read with h5py or pysnirf2.
+- The record describes sixteen volunteers; `data.mat` holds 9 subjects. Which of the volunteers they are is not stated.
+  `sub-01` ... `sub-09` follow the order of the source array.
+- The record says the trials "were time-locked to the command". Which point of the trial (attention cue, arrow, or movement
+  phase) corresponds to time 0 of the stored segment is not stated, so `events.tsv` marks only the whole segment and the hand.
+## Experiment (from the source record)
+Each hand movement trial: fixation cross for 2 s, then an arrow indicating the hand for 1.5 s, then 5 s of motor execution
+("bending and unbending of fingers to the palm's center"), then 15 s of rest. 40 trials (20 per hand) in random order.
+Device: NIRScout (NIRx, Germany), 8 sources and 8 detectors, sampling rate 7.8125 Hz, optodes over the primary motor cortex on an
+EASYCAP cap, 23 channels.
+## What the source does not state
+- Wavelengths, optode coordinates and which source and detector form each channel (the montage is shown only as a figure,
+  `Fig1.png`, at the source). Channel k is written as the nominal pair S<k>_D<k>; coordinates are n/a (NaN in the SNIRF arrays);
+  the SNIRF wavelength array holds [0, 0], meaning "not stated".
+- Age and sex per subject (the record gives only the group: males, 20 to 45 years).
+## Not converted
+The EMG envelopes in `data.mat` (`subject_EMG`) and the montage figure remain at the source record.
+## Ethics approval
+> The experimental procedure was performed following the Helsinki’s Declaration and approved by the local Ethics Committee of the Innopolis University.
+(Quoted from the description of the source record, https://doi.org/10.6084/m9.figshare.13530863.)
+## License and citation
+CC-BY-4.0. Please cite the source dataset (https://doi.org/10.6084/m9.figshare.13530863). A paper with the same title and authors is
+https://doi.org/10.1140/epjp/s13360-021-01516-7 (the record itself does not link it).
