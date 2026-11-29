@@ -1,3 +1,6 @@
+2.0.2 2026-11-29
+  - *_nirs.json SignalNote now names the SNIRF label StO2 (it still said O2sat after the relabel recorded as 1.0.1). Version numbers continue from 2.0.0; the entries numbered 1.0.0 and 1.0.1 were written after 2.0.0 and numbered in error. No data file changed.
+
 1.0.1 2026-11-28
   - SNIRF dataTypeLabel O2sat (not in the SNIRF specification) changed to the specification label StO2; channels.tsv names follow. No data value changed.
 

@@ -11,7 +11,7 @@
   "ManufacturersModelName": "NIRScout",
   "EpochLength": 18.56,
   "NIRSPlacementScheme": "n/a",
-  "SignalNote": "Each channel holds the baseline-corrected oxygen saturation of one trial, computed by the authors as (SaO2 - SaO2base)/SaO2base (source record). The values are dimensionless. BIDS and MNE-Python have no channel type for this quantity: channels are typed MISC in channels.tsv and the SNIRF dataTypeLabel is 'O2sat' (the name used in the source file).",
+  "SignalNote": "Each channel holds the baseline-corrected oxygen saturation of one trial, computed by the authors as (SaO2 - SaO2base)/SaO2base (source record). The values are dimensionless. BIDS and MNE-Python have no channel type for this quantity: channels are typed MISC in channels.tsv and the SNIRF dataTypeLabel is 'StO2', the SNIRF specification label for tissue oxygen saturation (the source file calls the array subject_O2sat; files before version 1.0.1 of CHANGES used the non-standard label 'O2sat'). The values are relative changes, not absolute saturation.",
   "SourceOptodeNote": "The source record states 8 sources and 8 detectors forming 23 channels and shows the montage only as a figure (Fig1.png at the source). Which source and detector form each channel is not in the data file: channel k is written as the nominal pair S<k>_D<k>, and the optode counts are these nominal labels.",
   "WavelengthNote": "The source does not state the wavelengths; the SNIRF probe/wavelengths array is required by the format and holds [0, 0] as a marker for 'not stated'.",
   "CapManufacturer": "EASYCAP"
