@@ -1,13 +1,18 @@
+2.0.3 2026-11-29
+  - CHANGES rewritten in the BIDS layout: newest version first, one entry per version, each dated with the day it was first recorded in the repository history; entries are listed by version number (2.0.0 was recorded before 1.0.1). No change description was removed.
+  - Version in dataset_description.json set to 2.0.3.
+  - No data file changed.
+
 2.0.2 2026-11-29
   - *_nirs.json SignalNote now names the SNIRF label StO2 (it still said O2sat after the relabel recorded as 1.0.1). Version numbers continue from 2.0.0; the entries numbered 1.0.0 and 1.0.1 were written after 2.0.0 and numbered in error. No data file changed.
+
+2.0.0 2026-11-28
+  - Re-converted from data.mat. The first NEMAR copy had concatenated the trials of each hand into one "continuous" series with a synthetic time axis and was typed raw; that copy is replaced.
+  - Changes made to the original (https://doi.org/10.6084/m9.figshare.13530863, version 1): MATLAB arrays written as SNIRF, one file per trial, values and time vector unchanged; hand and source trial index written to events.tsv; EMG envelopes and the figure not included.
+  - Typed as a BIDS derivative: the source holds baseline-corrected, band-pass filtered oxygen-saturation trials.
 
 1.0.1 2026-11-28
   - SNIRF dataTypeLabel O2sat (not in the SNIRF specification) changed to the specification label StO2; channels.tsv names follow. No data value changed.
 
 1.0.0 2026-11-28
   - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
-
-2.0.0 2026-11-28
-  - Re-converted from data.mat. The first NEMAR copy had concatenated the trials of each hand into one "continuous" series with a synthetic time axis and was typed raw; that copy is replaced.
-  - Changes made to the original (https://doi.org/10.6084/m9.figshare.13530863, version 1): MATLAB arrays written as SNIRF, one file per trial, values and time vector unchanged; hand and source trial index written to events.tsv; EMG envelopes and the figure not included.
-  - Typed as a BIDS derivative: the source holds baseline-corrected, band-pass filtered oxygen-saturation trials.
