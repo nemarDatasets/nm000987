@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS dataset for the analysis of oxygen saturation in the primary motor cortex during a single hand movement.",
-  "description": "This dataset provides baseline-corrected relative changes in oxygen saturation, measured with functional near-infrared spectroscopy (fNIRS) over the primary motor cortex while participants moved the left or right hand. It covers 9 subjects with 23 channels and about 20 trials per hand, stored as epoched single-trial SNIRF files. It is a BIDS derivative conversion of the fNIRS portion of a figshare release.",
-  "methods_description": "Data were recorded with a NIRScout system (NIRx) with 8 sources and 8 detectors at 7.8125 Hz, placed over the primary motor cortex on an EASYCAP cap, giving 23 channels. Each trial consisted of a 2 s fixation cross, a 1.5 s arrow cue, 5 s of finger bending and unbending, and 15 s of rest. There were 40 trials per participant (20 per hand) in random order. Data were band-pass filtered (0.01-0.1 Hz) and converted with the modified Beer-Lambert law. Trials were baseline-corrected as (SaO2 - SaO2base)/SaO2base.",
+  "description": "Baseline-corrected relative changes in oxygen saturation, measured with functional near-infrared spectroscopy (fNIRS) over the primary motor cortex while participants moved the left or right hand. The dataset holds single epoched trials from 9 subjects across 23 channels, converted to BIDS/SNIRF from a figshare release. It supports analysis of motor cortex hemodynamic responses during single hand movements.",
+  "methods_description": "Recorded with a NIRScout system (NIRx) with 8 sources and 8 detectors at 7.8125 Hz over the primary motor cortex, using an EASYCAP cap and 23 channels. Each trial consisted of a 2 s fixation cross, a 1.5 s arrow cue, 5 s of finger bending and unbending, and 15 s of rest, with 20 trials per hand in random order. Data were band-pass filtered (0.01-0.1 Hz) and baseline-corrected as (SaO2 - SaO2base)/SaO2base.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -75,5 +75,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "042061e066726674f9447890163b2dc6b98c4b38584bafdd99ee44c5eb1f5aba"
+  "source_hash": "0f4abcd83d028668cecb39c5735c2d958e64b3e758e712eb23e810ee9085910f"
 }
