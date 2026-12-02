@@ -3,7 +3,7 @@
   "BIDSVersion": "1.10.0",
   "DatasetType": "derivative",
   "License": "CC-BY-4.0",
-  "Version": "2.0.3",
+  "Version": "2.0.4",
   "Authors": [
     "S.A. Kurkin",
     "Artem Badarin",
@@ -20,7 +20,7 @@
   "SourceDatasets": [
     {
       "URL": "https://figshare.com/articles/dataset/13530863",
-      "DOI": "doi:10.6084/m9.figshare.13530863"
+      "DOI": "10.6084/m9.figshare.13530863"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
