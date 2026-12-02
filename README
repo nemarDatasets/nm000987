@@ -37,6 +37,10 @@ The EMG envelopes in `data.mat` (`subject_EMG`) and the montage figure remain at
 CC-BY-4.0. Please cite the source dataset (https://doi.org/10.6084/m9.figshare.13530863). A paper with the same title and authors is
 https://doi.org/10.1140/epjp/s13360-021-01516-7 (the record itself does not link it).
 
+## Conversion
+
+Each trial in `data.mat` (`subject_O2sat`) was written without altering values or the source time vector into an epoched SNIRF run (`task-lefthand` / `task-righthand`, `run-01`..`run-21`), with `DatasetType: derivative` documenting the upstream band-pass filtering (0.01–0.1 Hz) and baseline correction. Signal values are unchanged from the source MATLAB arrays.
+
 ## SNIRF data type label (version 1.0.2)
 - The SNIRF files label the signal with the SNIRF specification label StO2 (tissue oxygen saturation); earlier files used the non-standard label O2sat. The values are the source's relative change of oxygen saturation, (SaO2 - SaO2base)/SaO2base, a dimensionless quantity, not absolute saturation. Channel names in channels.tsv end in StO2.
 
@@ -44,11 +48,11 @@ https://doi.org/10.1140/epjp/s13360-021-01516-7 (the record itself does not link
 
 S.A. Kurkin, Artem Badarin, V.A. Maximenko, Vadim V. Grubov, Alexander E. Hramov. "fNIRS dataset for the analysis of oxygen saturation in the primary motor cortex during a single hand movement.". https://figshare.com/articles/dataset/13530863. This deposit is a signal-identical BIDS conversion of that release.
 
-## Licence and ethics status (2026-12-01)
+## Licence and ethics status (2026-12-02)
 
-- Licence recorded for this deposit: CC-BY-4.0. Where the source record states no licence, reuse only under the source record's terms until the authors confirm a licence (not yet confirmed for this deposit).
+- Licence recorded for this deposit: CC-BY-4.0 (matches the source figshare record https://doi.org/10.6084/m9.figshare.13530863, released under Creative Commons Attribution 4.0 International).
 - Ethics approvals recorded in dataset_description.json: The experimental procedure was performed following the Helsinki’s Declaration and approved by the local Ethics Committee of the Innopolis University. (https://doi.org/10.6084/m9.figshare.13530863).
 
 ## At a glance
 
-- 9 participant(s); 362 SNIRF recording(s); task(s): lefthand, righthand; device (sidecar): NIRx NIRScout; sampling 7.8125 Hz (conversion is signal-identical; details in Conversion below).
+- 9 participant(s); 362 SNIRF recording(s); task(s): lefthand, righthand; device (sidecar): NIRx NIRScout; sampling 7.8125 Hz (conversion is signal-identical; details in Conversion above).
