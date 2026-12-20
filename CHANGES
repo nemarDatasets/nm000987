@@ -1,3 +1,6 @@
+2.0.7	2026-12-20
+  - Added File organization section to README and stated 7.81 Hz (rounded from 7.8125 Hz) and 23 channels per recording in the summary.
+
 2.0.6 2026-12-15
   - Bumped version and updated CHANGES date to 2026-12-15.
 

@@ -55,4 +55,9 @@ S.A. Kurkin, Artem Badarin, V.A. Maximenko, Vadim V. Grubov, Alexander E. Hramov
 
 ## At a glance
 
-- 9 participant(s); 362 SNIRF recording(s); task(s): lefthand, righthand; device (sidecar): NIRx NIRScout; sampling 7.8125 Hz (conversion is signal-identical; details in Conversion above).
+- 9 participant(s); 362 SNIRF recording(s); task(s): lefthand, righthand; device (sidecar): NIRx NIRScout; 23 channels per recording; sampling 7.8125 Hz (7.81 Hz rounded; conversion is signal-identical; details in Conversion above).
+
+## File organization
+
+- `dataset_description.json`, `CHANGES`, `README`, `participants.tsv`: BIDS root metadata and participant table (9 subjects, `sub-01` through `sub-09`).
+- `sub-XX/nirs/`: Per-subject epoched fNIRS trial recordings (362 `.snirf` files total across `task-lefthand` and `task-righthand`), each accompanied by `_nirs.json`, `_channels.tsv`, `_events.tsv`, and `_events.json`, plus per-subject `_optodes.tsv` and `_coordsystem.json`.
