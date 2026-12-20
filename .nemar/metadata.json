@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS dataset for the analysis of oxygen saturation in the primary motor cortex during a single hand movement.",
-  "description": "Baseline-corrected relative changes in oxygen saturation (StO2) measured with fNIRS over the primary motor cortex while participants flexed the left or right hand. The BIDS derivative holds single epoched trials (about 20 per hand) from 9 male volunteers, recorded on a 23-channel NIRScout system at 7.8125 Hz. The signals were band-pass filtered (0.01-0.1 Hz) and baseline-corrected by the original authors, and values are unchanged from the source release.",
-  "methods_description": "Participants performed 40 trials (20 per hand, random order). Each trial consisted of a 2 s fixation cross, a 1.5 s arrow cue indicating the hand, 5 s of finger bending and unbending, and 15 s of rest. fNIRS was recorded with a NIRx NIRScout (8 sources, 8 detectors, 23 channels) at 7.8125 Hz, with optodes over the primary motor cortex on an EASYCAP cap. Data were band-pass filtered (0.01-0.1 Hz) and baseline-corrected as (SaO2 - SaO2base)/SaO2base.",
+  "description": "Baseline-corrected oxygen saturation signals recorded with functional near-infrared spectroscopy (fNIRS) over the primary motor cortex while participants moved either the left or right hand. The dataset contains single 18-s trials from 9 subjects across 23 channels, sampled at 7.8125 Hz. It is a BIDS/SNIRF conversion of the figshare release, with values unchanged and stored as epoched runs.",
+  "methods_description": "Recordings used a NIRx NIRScout system (8 sources, 8 detectors, 23 channels) on an EASYCAP cap over the primary motor cortex. Each trial consisted of a 2 s fixation cross, a 1.5 s arrow cue, 5 s of finger bending and unbending, and 15 s of rest, with 20 trials per hand in random order. Data were band-pass filtered (0.01-0.1 Hz) and baseline-corrected as (SaO2 - SaO2base)/SaO2base.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -20,9 +20,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "oxygen saturation"
     },
     {
       "term": "Motor Cortex",
@@ -30,10 +28,12 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
     },
     {
-      "term": "oxygen saturation"
+      "term": "hand movement"
     },
     {
-      "term": "hand movement"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "SNIRF"
@@ -75,5 +75,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "5368ac1b870660460a6f9bccdf4e2b69c53c12ace57d6fb87bb6e3033b8c3692"
+  "source_hash": "8d897949f52457b3e15195c27992f05ddbe81c8bbb610edf6a3ada8c3e852295"
 }
