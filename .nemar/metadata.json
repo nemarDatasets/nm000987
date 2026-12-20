@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS dataset for the analysis of oxygen saturation in the primary motor cortex during a single hand movement.",
-  "description": "Baseline-corrected oxygen saturation signals recorded with functional near-infrared spectroscopy (fNIRS) over the primary motor cortex while participants moved either the left or right hand. The dataset contains single 18-s trials from 9 subjects across 23 channels, sampled at 7.8125 Hz. It is a BIDS/SNIRF conversion of the figshare release, with values unchanged and stored as epoched runs.",
-  "methods_description": "Recordings used a NIRx NIRScout system (8 sources, 8 detectors, 23 channels) on an EASYCAP cap over the primary motor cortex. Each trial consisted of a 2 s fixation cross, a 1.5 s arrow cue, 5 s of finger bending and unbending, and 15 s of rest, with 20 trials per hand in random order. Data were band-pass filtered (0.01-0.1 Hz) and baseline-corrected as (SaO2 - SaO2base)/SaO2base.",
+  "description": "This dataset provides functional near-infrared spectroscopy (fNIRS) recordings of relative oxygen saturation changes over the primary motor cortex while participants moved the left or right hand. It contains baseline-corrected single trials from 9 subjects across 23 channels, recorded with a NIRx NIRScout system at 7.8125 Hz. It is a signal-identical BIDS/SNIRF conversion of the derived figshare release, with each trial stored as an epoched run.",
+  "methods_description": "Participants performed a cued motor task: a 2 s fixation cross, a 1.5 s arrow indicating the hand, 5 s of finger bending and unbending, then 15 s of rest, for 40 trials (20 per hand) in random order. fNIRS was acquired with a NIRx NIRScout (8 sources, 8 detectors, 23 channels) over the primary motor cortex. Data were band-pass filtered (0.01-0.1 Hz) and baseline-corrected as (SaO2 - SaO2base)/SaO2base.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -25,15 +25,14 @@
     {
       "term": "Motor Cortex",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D009044"
     },
     {
       "term": "hand movement"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "motor execution"
     },
     {
       "term": "SNIRF"
@@ -75,5 +74,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "8d897949f52457b3e15195c27992f05ddbe81c8bbb610edf6a3ada8c3e852295"
+  "source_hash": "bd57358e7a062430a0e338f2af357b158f76bf481f9fd2bdbe89dc7155e179e2"
 }
