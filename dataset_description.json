@@ -20,7 +20,8 @@
   "SourceDatasets": [
     {
       "URL": "https://figshare.com/articles/dataset/13530863",
-      "DOI": "10.6084/m9.figshare.13530863"
+      "DOI": "10.6084/m9.figshare.13530863",
+      "Version": "figshare:13530863"
     }
   ],
   "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
