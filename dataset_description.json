@@ -12,7 +12,7 @@
     "Alexander E. Hramov"
   ],
   "EthicsApprovals": [
-    "The experimental procedure was performed following the Helsinki\u2019s Declaration and approved by the local Ethics Committee of the Innopolis University. (https://doi.org/10.6084/m9.figshare.13530863)"
+    "The experimental procedure was performed following the Helsinki’s Declaration and approved by the local Ethics Committee of the Innopolis University. (https://doi.org/10.6084/m9.figshare.13530863)"
   ],
   "ReferencesAndLinks": [
     "https://figshare.com/articles/dataset/13530863"
@@ -34,5 +34,6 @@
       "Name": "NEMAR BIDS curation",
       "Description": "Format conversion of data.mat to SNIRF/BIDS without changing values: one epoched run per trial, source time vector kept."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm000987"
 }
