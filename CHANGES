@@ -32,4 +32,4 @@
   - SNIRF dataTypeLabel O2sat (not in the SNIRF specification) changed to the specification label StO2; channels.tsv names follow. No data value changed.
 
 1.0.0 2026-11-28
-  - Prepared clean BIDS release via nemar-digestion-framework (CC-BY-4.0, verified ethics, privacy-sanitized).
+  - Prepared clean BIDS release via NEMAR BIDS curation (CC-BY-4.0, verified ethics, privacy-sanitized).

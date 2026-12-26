@@ -31,7 +31,7 @@
       "Description": "In the words of the source record (https://doi.org/10.6084/m9.figshare.13530863): 'We applied a band-pass filter (0.01 - 0.1 Hz) to pre-process experimental fNIRS data before all calculations based on the modified Beer-Lambert law. FNIRS data acquisition and pre-processing procedures were performed with \"NIRScout\" software.' and 'The 18-s fNIRS trials were corrected to the baseline as (SaO2 - SaO2base)/SaO2base'. data.mat holds these baseline-corrected single trials."
     },
     {
-      "Name": "nemar-digestion-framework",
+      "Name": "NEMAR BIDS curation",
       "Description": "Format conversion of data.mat to SNIRF/BIDS without changing values: one epoched run per trial, source time vector kept."
     }
   ]
