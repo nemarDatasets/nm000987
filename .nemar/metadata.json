@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS dataset for the analysis of oxygen saturation in the primary motor cortex during a single hand movement.",
-  "description": "This dataset provides functional near-infrared spectroscopy (fNIRS) single-trial recordings of relative oxygen saturation changes over the primary motor cortex while participants performed left- or right-hand finger movements. It contains 9 subjects with about 20 trials per hand, recorded across 23 channels at 7.8125 Hz with a NIRScout system. The data are a signal-identical BIDS/SNIRF conversion of the baseline-corrected, band-pass filtered trials from the original figshare release.",
-  "methods_description": "Participants performed a cued motor task: 2 s fixation, 1.5 s arrow cue indicating the hand, 5 s of finger bending and unbending, then 15 s rest, with 40 trials (20 per hand) in random order. fNIRS was acquired with a NIRx NIRScout (8 sources, 8 detectors, 23 channels, 7.8125 Hz) over the primary motor cortex. Data were band-pass filtered (0.01-0.1 Hz), converted using the modified Beer-Lambert law, and baseline-corrected as (SaO2 - SaO2base)/SaO2base.",
+  "description": "This dataset provides functional near-infrared spectroscopy (fNIRS) recordings over the primary motor cortex from 9 male participants performing left- or right-hand finger-bending movements. It contains baseline-corrected relative changes in oxygen saturation for single 18-s trials across 23 channels, sampled at 7.8125 Hz. It is a BIDS/SNIRF conversion of a figshare release, with the signal values left unchanged.",
+  "methods_description": "fNIRS was recorded with a NIRx NIRScout system (8 sources, 8 detectors, 23 channels, 7.8125 Hz) over the primary motor cortex on an EASYCAP cap. Each trial comprised a 2 s fixation cross, a 1.5 s arrow cue indicating the hand, 5 s of finger bending and unbending, and 15 s of rest. There were 40 trials per participant, 20 per hand, in random order. Data were band-pass filtered (0.01-0.1 Hz) and baseline-corrected as (SaO2 - SaO2base)/SaO2base.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -67,13 +67,14 @@
     "nirs"
   ],
   "sizes": [
-    "90.13 MB (743 files)"
+    "39.52 MB (363 files)"
   ],
   "formats": [
     ".json",
+    ".md",
     ".snirf",
     ".tsv",
     ".yml"
   ],
-  "source_hash": "e01301ee0e8ba4dc638e6d01c07172a892df3433e2cb9853d79c7897ee76b4cd"
+  "source_hash": "e28c3cc9117482ed3798749dd5dfb3d32373d9a86b52f664fe92f83a2a006c01"
 }
